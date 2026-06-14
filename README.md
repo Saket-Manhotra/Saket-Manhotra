@@ -5,7 +5,7 @@
 # 👋 Hey there, I'm Saket Manhotra!
 
 🎓 **First-Year B.Tech CSE Student**  
-💻 **Python Developer** | 🚀 **Tech Enthusiast** | ⚡ **Future Software Engineer**
+
 
 ---
 
