@@ -4,7 +4,7 @@
 
 # 👋 Hey there, I'm Saket Manhotra!
 
-🎓 **First-Year B.Tech CSE Student**  
+🎓 **Third-Year B.Tech CSE Student**  
 
 
 ---
@@ -20,7 +20,7 @@
 
 ## 🧰 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logcleoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
